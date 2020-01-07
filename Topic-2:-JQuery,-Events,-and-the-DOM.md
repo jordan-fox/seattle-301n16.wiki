@@ -1,7 +1,7 @@
-JavaScript and jQuery book by Jon Duckett pages 293-301, 306-331 and 354-357
-https://www.codefellows.org/blog/6-reasons-for-pair-programming/
-JavaScript and jQuery book by Jon Duckett pages 332-335
-JavaScript and jQuery book by Jon Duckett pages 302-305
+1. JavaScript and jQuery book by Jon Duckett pages 293-301, 306-331 and 354-357
+2. https://www.codefellows.org/blog/6-reasons-for-pair-programming/
+3. JavaScript and jQuery book by Jon Duckett pages 332-335
+4. JavaScript and jQuery book by Jon Duckett pages 302-305
 --------------------------------------------------------------------------
 JQUERY
 * Looping: jquery allows you to update multiple elements using one method instead of having to loop through the code like you would in javascript.
