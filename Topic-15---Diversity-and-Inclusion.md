@@ -1,0 +1,6 @@
+* https://qz.com/911737/silicon-valleys-gender-gap-is-the-result-of-computer-game-marketing-20-years-ago/
+* https://informationisbeautiful.net/visualizations/diversity-in-tech/
+* https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
+
+***
+> The articles highlighted that the tech industry is dominated by males. And among males, white males specifically. The first article points to marketing in the 1980s that was targeted at the only remaining presumed audience when a video game recession hit. That audience was boys. This had a follow-on effect of making and targeting more games and advertisements towards boys. The next article is an interactive field of data that visually allows you to sort through different companies by there gender and ethnicity of employees. The last highlights that teams with higher diversity often end up with better solutions because there are multiple points of view and ways of solving a problem brought to bear, not just a homogeneous one.
