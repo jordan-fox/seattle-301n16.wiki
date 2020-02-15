@@ -1,0 +1,5 @@
+* https://devcenter.heroku.com/articles/getting-started-with-nodejs
+* https://howtonode.org/deploy-blog-to-heroku
+
+***
+This is a quick setup instruction based on the devcenter.heroku.com Set Up step. To get started with heroku begin by installing Git. You will then need to install the Heroku Command Line Interface (CLI) for your platform. Install snap next in your terminal by typing: `sudo snap install heroku --class`. Wait for installation to complete, then type `heroku login` in your command line. This should take you to the heroku login page in your browser. Click the `Log in` button. Heroku requires any Node version greater than 8. Check by typing in your command line `node --version`. You also need `npm`. Type `npm --version` in your command line to see what version you have. Now check your `git` version by typing `git --version`.
